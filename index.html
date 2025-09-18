@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Deogam Traders — Logistics Connector</title>
+  <meta name="description" content="Deogam Traders — आपका भरोसेमंद शिपिंग और ट्रांसपोर्ट कनेक्टर" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --primary:#0b74da;
+      --dark:#0a2540;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f5f8ff;
+      --radius:12px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial; margin:0; background:var(--bg); color:var(--dark); -webkit-font-smoothing:antialiased}
+    header{background:linear-gradient(90deg,var(--primary), #0a9ed8); color:white; padding:22px 18px; display:flex; align-items:center; justify-content:space-between; gap:20px}
+    .logo{display:flex; align-items:center; gap:12px}
+    .logo .mark{width:48px;height:48px;border-radius:10px;background:rgba(255,255,255,0.14);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav a{color:rgba(255,255,255,0.95); margin-left:14px; text-decoration:none; font-weight:600}
+    .container{max-width:1100px;margin:26px auto;padding:0 16px}
+    .hero{display:grid; grid-template-columns:1fr 420px; gap:26px; align-items:center}
+    .card{background:var(--card); padding:20px; border-radius:var(--radius); box-shadow:0 6px 18px rgba(14,30,37,0.06)}
+    h1{margin:0 0 8px;font-size:28px}
+    p.lead{color:var(--muted); margin:0 0 18px}
+
+    /* Booking form */
+    form .row{display:flex; gap:10px}
+    input[type="text"], input[type="tel"], input[type="date"], input[type="number"], select, textarea{
+      width:100%; padding:11px 12px; border-radius:8px; border:1px solid #e6eef8; font-size:14px; outline:none;
+    }
+    label{font-size:13px; color:var(--muted); display:block; margin-bottom:6px}
+    button.primary{background:var(--primary); color:white; border:none; padding:12px 16px; border-radius:8px; cursor:pointer; font-weight:600}
+    button.ghost{background:transparent; border:1px solid #dbeefc; padding:10px 12px; border-radius:8px; cursor:pointer; color:var(--dark)}
+    .small{font-size:13px;color:var(--muted)}
+
+    /* sections */
+    .features{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:18px}
+    .feature{padding:18px; border-radius:10px; background:linear-gradient(180deg,#ffffff 0%, #fbfdff 100%);}
+    .partners{display:flex; gap:10px; flex-wrap:wrap}
+    .partner-chip{background:#fff; padding:8px 12px; border-radius:8px; box-shadow:0 4px 12px rgba(10,20,30,0.03);}
+
+    footer{margin-top:28px; padding:20px 16px; text-align:center; color:var(--muted)}
+    .grid-2{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+    .mt{margin-top:16px}
+    .success{background:#e6ffef;border:1px solid #a7f0c8;padding:12px;border-radius:8px;color:#0b6b3a;display:none}
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr; }
+      .features{grid-template-columns:repeat(2,1fr)}
+      .grid-2{grid-template-columns:1fr}
+    }
+    @media(max-width:520px){
+      .features{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="mark">DT</div>
+    <div>
+      <div style="font-weight:700">Deogam Traders</div>
+      <div style="font-size:13px;color:rgba(255,255,255,0.9)">Logistics • Shipping • Connector</div>
+    </div>
+  </div>
+
+  <nav>
+    <a href="#book">बुकिंग</a>
+    <a href="#how">कैसे काम करता है</a>
+    <a href="#partner">Partner</a>
+    <a href="#contact">संपर्क</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div>
+      <div class="card">
+        <h1>सस्ते और भरोसेमंद शिपिंग के लिए — Deogam Traders</h1>
+        <p class="lead">हम Transporters और Customers को जोड़ते हैं — आपका सामान सही समय पर, सही दाम में। बिना जटिलताओं के बस बुक करें और हम गाड़ी का इंतजाम कर दें।</p>
+
+        <div class="grid-2">
+          <div>
+            <h3 style="margin:0 0 8px">क्यों Deogam Traders?</h3>
+            <ul style="padding-left:18px; color:var(--muted); margin:0">
+              <li>ऑन-डिमांड ट्रांसपोर्टर नेटवर्क</li>
+              <li>Transparent Rates — कमीशन पहले से पता</li>
+              <li>Pickup & Door-to-door Delivery</li>
+            </ul>
+          </div>
+          <div style="text-align:right">
+            <div class="small">Need help? WhatsApp:</div>
+            <div style="font-weight:700; margin-top:6px">+91-XXXXXXXXXX</div>
+            <div class="mt small">ईमेल: hello@deogamtraders.example</div>
+          </div>
+        </div>
+
+        <div class="features mt">
+          <div class="feature">
+            <strong>Local Trucks</strong>
+            <p class="small">Tempo / Truck / Tata 407 — लोकल पार्टनर्स</p>
+          </div>
+          <div class="feature">
+            <strong>Pan-India Coverage</strong>
+            <p class="small">दिल्ली ↔ मुंबई ↔ कोलकाता ↔ चेन्नई</p>
+          </div>
+          <div class="feature">
+            <strong>Flexible Payments</strong>
+            <p class="small">UPI / Bank Transfer / Cash on Delivery (arranged)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Booking form card -->
+    <aside class="card" aria-labelledby="bookh">
+      <h2 id="bookh" style="margin:0 0 10px">शिपमेंट बुक करें</h2>
+      <p class="small">नीचे फ़ॉर्म भरें — हम 1 घंटा के अंदर कोट भेज देंगे।</p>
+
+      <!-- Replace "youremail@example.com" with your email or use google form URL -->
+      <div id="form-wrap">
+        <form id="bookingForm" action="https://formsubmit.co/youremail@example.com" method="POST" autocomplete="off">
+          <!-- FormSubmit स्पेशल hidden fields (optional): -->
+          <input type="hidden" name="_subject" value="नई बुकिंग - Deogam Traders">
+          <input type="hidden" name="_captcha" value="false">
+
+          <label>पूरा नाम</label>
+          <input type="text" name="name" placeholder="आपका नाम" required>
+
+          <label>मोबाइल नंबर</label>
+          <input type="tel" name="phone" placeholder="10-digit mobile" pattern="[0-9]{10}" required>
+
+          <label>पिकअप लोकेशन</label>
+          <input type="text" name="pickup" placeholder="शहर / पिन / पता" required>
+
+          <label>डिलीवरी लोकेशन</label>
+          <input type="text" name="drop" placeholder="शहर / पिन / पता" required>
+
+          <div class="row">
+            <div style="flex:1">
+              <label>वजन (Kg)</label>
+              <input type="number" name="weight" min="0" placeholder="वजन" required>
+            </div>
+            <div style="flex:1">
+              <label>सामान का प्रकार</label>
+              <select name="type" required>
+                <option value="">चुनें</option>
+                <option>Electronics</option>
+                <option>Clothes</option>
+                <option>Machinery</option>
+                <option>Household</option>
+                <option>Others</option>
+              </select>
+            </div>
+          </div>
+
+          <label>अनुमानित पिकअप तारीख</label>
+          <input type="date" name="date" required>
+
+          <label>अतिरिक्त जानकारी (optional)</label>
+          <textarea name="notes" rows="3" placeholder="Special instructions"></textarea>
+
+          <div style="display:flex; gap:10px; margin-top:10px; align-items:center">
+            <button type="submit" class="primary">बुकिंग भेजें</button>
+            <button type="button" class="ghost" onclick="showUPI()">UPI पेमेंट करें</button>
+          </div>
+        </form>
+
+        <div id="success" class="success mt">धन्यवाद! आपकी बुकिंग रिसीव हो गई है। हम 1 घंटे में संपर्क करेंगे।</div>
+      </div>
+
+      <div class="mt small">
+        <strong>नोट:</strong> शुरुआत में हम आपको फोन से Rate confirm कर के कन्फर्म करेंगे। Commission पहले से बताएंगे।
+      </div>
+    </aside>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="mt">
+    <div class="card">
+      <h2>कैसे काम करता है</h2>
+      <div style="display:flex; gap:12px; margin-top:12px; flex-wrap:wrap">
+        <div style="flex:1; min-width:220px">
+          <h4 style="margin:4px 0">1) बुकिंग करें</h4>
+          <p class="small">यहाँ फ़ॉर्म भरें या WhatsApp पर डिटेल भेजें।</p>
+        </div>
+        <div style="flex:1; min-width:220px">
+          <h4 style="margin:4px 0">2) Rate और ETA पाएं</h4>
+          <p class="small">हम आपके लिए Transporter से सबसे सस्ता और भरोसेमंद विकल्प लाते हैं।</p>
+        </div>
+        <div style="flex:1; min-width:220px">
+          <h4 style="margin:4px 0">3) Pickup & Delivery</h4>
+          <p class="small">Partner transporter आपके पते पर जाकर सामान उठाएगा और डिलीवर करेगा।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partner signup -->
+  <section id="partner" class="mt">
+    <div class="card">
+      <h2>Transporter / Partner बनें</h2>
+      <p class="small">अगर आप ट्रक/tempo owner हो और पार्टनरशिप करना चाहते हो, नीचे फार्म भरें — हम आपको काम भेजेंगे।</p>
+
+      <div style="display:flex; gap:10px; margin-top:12px; flex-wrap:wrap">
+        <input style="flex:1; min-width:180px; padding:10px;border-radius:8px;border:1px solid #e6eef8" placeholder="Owner Name" id="pr_name">
+        <input style="flex:1; min-width:180px; padding:10px;border-radius:8px;border:1px solid #e6eef8" placeholder="Mobile / WhatsApp" id="pr_phone">
+        <input style="flex:1; min-width:180px; padding:10px;border-radius:8px;border:1px solid #e6eef8" placeholder="Vehicle Type (Truck/Tempo)" id="pr_vehicle">
+        <button class="primary" onclick="partnerSignup()">Sign Up</button>
+      </div>
+      <div id="partnerMsg" class="small mt" style="color:green;display:none">धन्यवाद — हमारी टीम जल्द आपसे संपर्क करेगी।</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="mt">
+    <div class="card">
+      <h2>संपर्क करें</h2>
+      <div style="display:flex; gap:18px; align-items:center; flex-wrap:wrap">
+        <div style="flex:1; min-width:220px">
+          <p style="margin:6px 0"><strong>फोन:</strong> +91-XXXXXXXXXX</p>
+          <p style="margin:6px 0"><strong>ईमेल:</strong> hello@deogamtraders.example</p>
+          <p style="margin:6px 0"><strong>WhatsApp:</strong> +91-XXXXXXXXXX</p>
+        </div>
+        <div style="flex:1; min-width:240px">
+          <p class="small">Address: Your Office / City, State</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="yr"></span> Deogam Traders • Built with care • Terms apply
+  </footer>
+</main>
+
+<script>
+  // replace year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // form behaviour: show success message on submit without leaving (prevents actual redirect only for demo)
+  const form = document.getElementById('bookingForm');
+  const successBox = document.getElementById('success');
+
+  form.addEventListener('submit', function(e){
+    // If you want the form to actually submit to FormSubmit, comment out the next two lines.
+    // The code below handles UI success only. For a live email, remove preventDefault.
+    // e.preventDefault();
+    // successBox.style.display = 'block';
+
+    // Recommended: keep default submit so FormSubmit sends email.
+    // But show friendly message after brief timeout:
+    successBox.style.display = 'block';
+    setTimeout(()=> {
+      // allow form to continue (FormSubmit will redirect), or remove this block to let default behavior go immediately.
+    }, 600);
+  });
+
+  // Partner signup (simple UI)
+  function partnerSignup(){
+    const n = document.getElementById('pr_name').value.trim();
+    const p = document.getElementById('pr_phone').value.trim();
+    const v = document.getElementById('pr_vehicle').value.trim();
+    if(!n || !p || !v){ alert('कृपया सभी फील्ड भरें'); return; }
+    // Here we simply show a message. In production, send to your backend or Google Sheet.
+    document.getElementById('partnerMsg').style.display = 'block';
+    // clear
+    document.getElementById('pr_name').value = '';
+    document.getElementById('pr_phone').value = '';
+    document.getElementById('pr_vehicle').value = '';
+  }
+
+  // Show UPI modal (simple)
+  function showUPI(){
+    const upi = prompt('हमारा UPI ID दर्ज करें (या अपने ग्राहक को यह ID दें):', 'deogam@upi');
+    if(upi){
+      alert('UPI ID: ' + upi + '\\nकृपया UPI से भुगतान करें और ट्रांक्सक्शन screenshot हमें भेजें।');
+    }
+  }
+</script>
+
+</body>
+</html>
